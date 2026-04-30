@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Algoritmos</title>
+    <link rel="stylesheet" href="../styles/estiloc.css">
+
+    <style>
+        .tabla-flujo {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        .tabla-flujo td {
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* FIGURAS */
+
+        .ovalo {
+            width: 120px;
+            height: 60px;
+            border: 2px solid black;
+            border-radius: 50%;
+            margin: auto;
+            line-height: 60px;
+        }
+
+        .rectangulo {
+            width: 120px;
+            height: 60px;
+            border: 2px solid black;
+            margin: auto;
+            line-height: 60px;
+        }
+
+        .rombo {
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            transform: rotate(45deg);
+            margin: auto;
+        }
+
+        .rombo span {
+            display: block;
+            transform: rotate(-45deg);
+            line-height: 100px;
+        }
+
+        .paralelogramo {
+            width: 120px;
+            height: 60px;
+            border: 2px solid black;
+            transform: skewX(-20deg);
+            margin: auto;
+            line-height: 60px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="padre">
+        <header>
+            <table>
+                <tr>
+                    <td><div class="logo"><img src="../imagenes/infor.jpg" width="50px" height="50px"></div></td>
+                    <td><div class="titulo">Algoritmos</div></td>
+                </tr>
+            </table>
+        </header>
+
+        <nav>
+            <table>
+                <tr>
+                    <td><div class="caja"><a href="../index.html">Home</a></div></td>
+                    <td><div class="caja"><a href="../paginas/definiciones.html">Definiciones</a></div></td>
+                    <td><div class="caja"><a href="../paginas/personajes.html">Personajes</a></div></td>
+                    <td><div class="caja"><a href="../paginas/generaciones.html">Generaciones</a></div></td>
+                    <td><div class="caja"><a href="../paginas/so.html">Sistemas Operativos</a></div></td>
+                    <td><div class="caja"><a href="#">Algoritmos</a></div></td>
+                    <td><div class="caja"><a href="../paginas/sn.html">Sistemas Numericos</a></div></td>
+                </tr>
+            </table>
+        </nav>
+
+        <section>
+            <h2 style="text-align:center;">Figuras de Diagramas de Flujo</h2>
+
+            <table class="tabla-flujo">
+                <tr>
+                    <td>
+                        <div class="ovalo">Inicio/Fin</div>
+                    </td>
+                    <td>
+                        Indica el inicio o el final de un algoritmo.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="rectangulo">Proceso</div>
+                    </td>
+                    <td>
+                        Representa una instrucción o acción.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="rombo"><span>Decisión</span></div>
+                    </td>
+                    <td>
+                        Indica una condición (sí o no).
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="paralelogramo">Entrada/Salida</div>
+                    </td>
+                    <td>
+                        Representa datos que entran o salen.
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <footer>
+            <h5>
+                Elaborado por: Luis Huanca UMSA, 2026
+            </h5>
+        </footer>
+    </div>
+</body>
+</html>
